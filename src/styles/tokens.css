@@ -1,0 +1,78 @@
+:root {
+  /* Palette: Warm Ivory, Deep Ink, Terracotta & Forest Green */
+  --bg-ivory: #f6f3ec;
+  --bg-cream: #efeae0;
+  --bg-paper: #fbf9f5;
+  --bg-slate-tint: #eceef0;
+
+  --ink: #17202a;
+  --ink-secondary: #394652;
+  --ink-muted: #55616d;
+  --ink-inverse: #f6f3ec;
+  --ink-inverse-muted: #c9d3dc;
+
+  --accent-terracotta: #b6543a;
+  --accent-terracotta-text: #8f3e28;
+  --accent-terracotta-soft: #f3e2dc;
+
+  --accent-forest: #244f3e;
+  --accent-forest-soft: #e1ece6;
+  --accent-sage: #a9cbb9;
+
+  --border-hairline: #d6cfc1;
+  --border-subtle: #e4ddd0;
+  --border-strong: #17202a;
+
+  /* Typography */
+  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.0625rem;
+  --text-lg: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem);
+  --text-xl: clamp(1.375rem, 1.2rem + 0.8vw, 1.75rem);
+  --text-2xl: clamp(1.85rem, 1.4rem + 1.8vw, 2.75rem);
+  --text-3xl: clamp(2.25rem, 1.65rem + 2.6vw, 3.6rem);
+  --text-hero: clamp(2.45rem, 1.6rem + 3.6vw, 4.55rem);
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* Layout */
+  --container-max: 1240px;
+  --container-pad: clamp(1.25rem, 4vw, 3rem);
+  --header-height: 76px;
+
+  /* Radii & Motion */
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-pill: 999px;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-med: 320ms;
+  --duration-reveal: 650ms;
+
+  /* Shadows (subtle, architectural — zero glow) */
+  --shadow-subtle: 0 2px 10px rgba(23, 32, 42, 0.04);
+  --shadow-card: 0 12px 32px rgba(23, 32, 42, 0.06);
+  --shadow-modal: 0 24px 64px rgba(23, 32, 42, 0.22);
+}

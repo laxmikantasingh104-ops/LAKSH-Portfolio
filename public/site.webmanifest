@@ -1,0 +1,17 @@
+{
+  "name": "LAKSH — Laxmikanta Singh",
+  "short_name": "LAKSH",
+  "description": "Personal developer portfolio of Laxmikanta Singh, aspiring full-stack developer and BCA student.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F3EC",
+  "theme_color": "#17202A",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
