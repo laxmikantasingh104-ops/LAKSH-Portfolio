@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "LAKSH — Personal developer portfolio of Laxmikanta Singh, aspiring full-stack developer and BCA student at C.V. Raman Global University.",
+  "description": "LAKSH - Personal developer portfolio of Laxmikanta Singh, aspiring full-stack developer and BCA student at C.V. Raman Global University.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
